@@ -1,6 +1,6 @@
-# ez-receipt-fsa
+# Explanation of Benefits (EOB) PDF Downloader Tool
 
-Automated downloader for Explanation of Benefits (EOB) PDFs from your insurance member portal. Uses browser automation so it works even on JavaScript-heavy portals that require a real login session.
+Automated downloader for Explanation of Benefits (EOB) PDFs from your insurance member portal. Uses browser automation so it works even on JavaScript-heavy portals that require a real login session. Currently works for Anthem BCBS. 
 
 ---
 
@@ -29,6 +29,8 @@ cp .env.example .env
 ```
 
 ```dotenv
+USERNAME=USERNAME
+PASSWORD=PASSWORD
 PORTAL_URL=https://member.yourinsurer.com
 DOWNLOAD_DIR=./downloads
 SESSION_FILE=./session/state.json
